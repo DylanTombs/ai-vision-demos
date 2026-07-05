@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+models/
+*annotated.jpg
+.DS_Store
+*_detect.mp4
+*_pose.mp4
+*_segment.mp4
+runs/
+*.jpg
+!docs/*.jpg
