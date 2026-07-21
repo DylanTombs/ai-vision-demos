@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Hand gestures",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/hand_gestures/demo.py",
+      "args": [
+        "--windowed"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "YOLO detect",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/yolo_live/demo.py",
+      "args": [
+        "--mode",
+        "detect",
+        "--windowed"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "YOLO pose",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/yolo_live/demo.py",
+      "args": [
+        "--mode",
+        "pose",
+        "--windowed"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "YOLO segment",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/yolo_live/demo.py",
+      "args": [
+        "--mode",
+        "segment",
+        "--windowed"
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}
