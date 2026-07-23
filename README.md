@@ -14,3 +14,24 @@ Live webcam demos to record for reels.
 ```bash
 ./setup.sh
 ```
+
+## Run in VS Code
+
+1. Open this folder in VS Code (install the Python extension if asked).
+2. Run and Debug (⇧⌘D) → pick a demo from the dropdown → ▶.
+3. First time: macOS asks for camera access for VS Code. Allow it, then quit and reopen VS Code.
+4. Press `q` in the demo window to quit.
+
+VS Code runs them in a window. For recording, run fullscreen from the terminal:
+
+```bash
+uv run python hand_gestures/demo.py
+uv run python yolo_live/demo.py --mode detect    # or pose / segment
+```
+
+Add `--camera 1` if it opens the wrong camera.
+
+## Recording
+
+- Cmd+Shift+5 → record selected portion, or QuickTime → File → New Screen Recording.
+- Good light on your hands and face makes tracking steadier.
