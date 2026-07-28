@@ -35,3 +35,12 @@ Add `--camera 1` if it opens the wrong camera.
 
 - Cmd+Shift+5 → record selected portion, or QuickTime → File → New Screen Recording.
 - Good light on your hands and face makes tracking steadier.
+
+## Run YOLO on a video file
+
+```bash
+uv run python yolo_live/demo.py --mode detect --video ~/Movies/clip.mov    # or pose / segment
+```
+
+Plays a preview while it works (press `q` to stop early) and saves `clip_detect.mp4` in this folder.
+Add `--no-preview` to just save, or `--out name.mp4` to pick the file name.
