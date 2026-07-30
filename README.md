@@ -44,3 +44,9 @@ uv run python yolo_live/demo.py --mode detect --video ~/Movies/clip.mov    # or 
 
 Plays a preview while it works (press `q` to stop early) and saves `clip_detect.mp4` in this folder.
 Add `--no-preview` to just save, or `--out name.mp4` to pick the file name.
+
+## Test without a webcam
+
+```bash
+uv run python hand_gestures/demo.py --image path/to/hand.jpg
+```
