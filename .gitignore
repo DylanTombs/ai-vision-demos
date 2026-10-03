@@ -9,3 +9,4 @@ models/
 runs/
 *.jpg
 !docs/*.jpg
+captures/
